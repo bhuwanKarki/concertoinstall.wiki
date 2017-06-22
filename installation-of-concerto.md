@@ -18,7 +18,8 @@ the full concerto package(concerto-full) will include imagemagick, ruby, Mysql c
 Apache2 webserver is easily install using a ubuntu package manager(apt). you can follow the instruction below
 1. **sudo apt-get update ** (update the newest version of package dependencies)
 2.  **sudo apt-get install apache2** (sudo is used for root privilege)
-when apache2 is installed you can restart the apache2  with **sudo systemctl restart apache2 **(command)
+when apache2 is installed you can restart the apache2  with 
+**sudo systemctl restart apache2 **(command)
 you can adjust firewall to allow traffic
 **sudo ufw app list** (check the application profile)
 **sudo ufw app info "Apache Full" **Output
