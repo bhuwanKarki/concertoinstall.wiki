@@ -16,9 +16,25 @@ the full concerto package(concerto-full) will include imagemagick, ruby, Mysql c
 ## for the beginner's installation of prerequisites
 ### 1. installation of A webserver( apache2)
 Apache2 webserver is easily install using a ubuntu package manager(apt). you can follow the instruction below
-1. sudo apt-get update  (update the newest version of package dependencies)
-2.  sudo apt-get install apache2 (sudo is used for root privilege)
-when apache2 is installed you can restart the apache2  with sudo systemctl restart apache2 (command)
+1. **sudo apt-get update ** (update the newest version of package dependencies)
+2.  **sudo apt-get install apache2** (sudo is used for root privilege)
+when apache2 is installed you can restart the apache2  with **sudo systemctl restart apache2 **(command)
 you can adjust firewall to allow traffic
-sudo ufw app list (check the application profile)
-sudo ufw app info "Apache Full" 
+**sudo ufw app list** (check the application profile)
+**sudo ufw app info "Apache Full" **Output
+Profile: Apache Full
+Title: Web Server (HTTP,HTTPS)
+Description: Apache v2 is the next generation of the omnipresent Apache web
+server.
+
+Ports:
+  80,443/tcp
+Allow incoming traffic for this profile:
+
+**sudo ufw allow in "Apache Full"**
+
+You can do a spot check right away to verify that everything went as planned by visiting your server's public IP address in your web browser 
+http://your_server_IP_address or localhost
+### 2.install mysql
+**sudo apt-get install mysql-server** (install the mysql server)
+During the installation, your server will ask you to select and confirm a password for the MySQL "root" user. This is an administrative account in MySQL that has increased privileges. 
