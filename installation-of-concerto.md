@@ -45,6 +45,7 @@ the first step is to install some dependencies for Ruby.
 `sudo apt-get update`
 `sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev nodejs`
 there are different method through which you can install Ruby. most people use `rbenv` i am choosing `rbenv` as method:
+
 `git clone https://github.com/rbenv/rbenv.git ~/.rbenv `
 
 `echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc`
@@ -60,12 +61,16 @@ there are different method through which you can install Ruby. most people use `
 `exec $SHELL`
 
 `rbenv install 2.4.0`
+
 `rbenv global 2.4.0`
+
 `ruby -v`
 The last step is to install Bundler
 
 `gem install bundler`
+
 rbenv users need to run 
+
 `rbenv rehash`  after installing bundler.
 
 ### 4. install Phusion passanger+ apache2 module
